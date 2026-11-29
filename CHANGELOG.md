@@ -1,5 +1,23 @@
 # Changelog
 
+### v8.79.1 (2026-11-29)
+
+**Bug fixes**:
+
+- \[PATCH] fix: handle missing and corrupted external resource indexes (● [484aa9b](https://github.com/corejslib/core/commit/484aa9bf3); 👬 zdm)
+
+- \[PATCH] fix: prevent stale external resource index fields (● [fdd545b](https://github.com/corejslib/core/commit/fdd545b68); 👬 zdm)
+
+- \[PATCH] fix: replace external resources atomically (● [972da73](https://github.com/corejslib/core/commit/972da731b); 👬 zdm)
+
+- \[PATCH] fix: write external resource index atomically (● [bf80f69](https://github.com/corejslib/core/commit/bf80f699a); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: replace temporary resource helpers with native filesystem operations (● [9e86116](https://github.com/corejslib/core/commit/9e861168e); 👬 zdm)
+
+Compare with the previous release: [v8.79.0...v8.79.1](https://github.com/corejslib/core/compare/v8.79.0...v8.79.1)
+
 ### v8.79.0 (2026-11-28)
 
 **New features**:
