@@ -1,5 +1,35 @@
 # Changelog
 
+### v8.80.0 (2026-11-29)
+
+**New features**:
+
+- \[MINOR] feat: add proxy protocol parsing to readable streams (● [83fe875](https://github.com/corejslib/core/commit/83fe87553); 👬 zdm)
+
+- \[MINOR] feat: add web base64 stream encoders and decoders (● [5e30961](https://github.com/corejslib/core/commit/5e30961c3); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: harden ip address parsing and formatting (● [f48e5a7](https://github.com/corejslib/core/commit/f48e5a7ed); 👬 zdm)
+
+- \[PATCH] fix: harden proxy connection handling (● [a561dc3](https://github.com/corejslib/core/commit/a561dc33a); 👬 zdm)
+
+- \[PATCH] fix: prevent reads after stream end and improve length errors (● [7d8777e](https://github.com/corejslib/core/commit/7d8777eaa); 👬 zdm)
+
+- \[PATCH] fix: rename external resource files synchronously (● [edae393](https://github.com/corejslib/core/commit/edae393dd); 👬 zdm)
+
+- \[PATCH] fix: retry transient windows rename failures (● [3f69d92](https://github.com/corejslib/core/commit/3f69d92de); 👬 zdm)
+
+- \[PATCH] fix: validate proxy protocol address data (● [81e06e1](https://github.com/corejslib/core/commit/81e06e1e5); 👬 zdm)
+
+- \[PATCH] fix: validate proxy protocol address families (● [b0173e3](https://github.com/corejslib/core/commit/b0173e3c3); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: delegate proxy protocol parsing to socket (● [862aedc](https://github.com/corejslib/core/commit/862aedcc7); 👬 zdm)
+
+Compare with the previous release: [v8.79.1...v8.80.0](https://github.com/corejslib/core/compare/v8.79.1...v8.80.0)
+
 ### v8.79.1 (2026-11-29)
 
 **Bug fixes**:
