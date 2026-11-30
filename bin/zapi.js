@@ -238,14 +238,16 @@ class ApiCli {
             if ( !event ) continue;
 
             api.on( event, ( ...args ) => {
-                console.log( JSON.stringify(
-                    {
-                        event,
-                        "arguments": args,
-                    },
-                    null,
-                    4
-                ) );
+                console.log(
+                    JSON.stringify(
+                        {
+                            event,
+                            "arguments": args,
+                        },
+                        null,
+                        4
+                    )
+                );
             } );
         }
 

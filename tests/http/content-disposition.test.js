@@ -137,9 +137,11 @@ async function getHeaders ( header, client, postFormData, callback ) {
         await globalThis.fetch( url, {
             "method": "POST",
             "body": formData,
-            "dispatcher": new Dispatcher1Wrapper( new fetch.Dispatcher( {
-                "pipelining": 0,
-            } ) ),
+            "dispatcher": new Dispatcher1Wrapper(
+                new fetch.Dispatcher( {
+                    "pipelining": 0,
+                } )
+            ),
         } );
     }
 
