@@ -124,7 +124,6 @@
     },
     "bin": {
         "install-google-chrome": "bin/install-google-chrome.js",
-        "nenv": "bin/nenv.js",
         "zapi": "bin/zapi.js"
     },
     "files": [
