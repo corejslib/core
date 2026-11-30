@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.80.1 (2026-11-30)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: refactor tar api (● [538343f](https://github.com/corejslib/core/commit/538343f2c); 👬 zdm)
+
+Compare with the previous release: [v8.80.0...v8.80.1](https://github.com/corejslib/core/compare/v8.80.0...v8.80.1)
+
 ### v8.80.0 (2026-11-29)
 
 **New features**:
