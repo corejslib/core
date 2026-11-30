@@ -1,14 +1,13 @@
 #!/usr/bin/env -S node
 
 import path from "node:path";
-import { pipeline } from "node:stream/promises";
 import Cli from "#lib/cli";
 import { readConfig } from "#lib/config";
 import ExternalResourceBuilder from "#lib/external-resource-builder";
 import Uws from "#lib/external-resources/uws";
 import fetch from "#lib/fetch";
 import { globSync } from "#lib/fs";
-import tar from "#lib/tar";
+import { extractTar } from "#lib/tar";
 import { TmpDir } from "#lib/tmp";
 
 const UWS_VERSION = "20.72.0",
@@ -36,13 +35,10 @@ const res = await fetch( uwsUrl );
 if ( !res.ok ) throw res;
 
 // download and unpack
-await pipeline(
-    res.body,
-    tar.extract( {
-        "cwd": tmp.path,
-        "strip": 1,
-    } )
-);
+await extractTar( res.body, {
+    "output": tmp.path,
+    "strip": 1,
+} );
 
 const meta = { "uws": "v" + ( await readConfig( tmp.path + "/package.json" ) ).version },
     resources = [];
