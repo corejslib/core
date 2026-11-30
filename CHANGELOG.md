@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.80.2 (2026-11-30)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: update tar module import (● [fa9157a](https://github.com/corejslib/core/commit/fa9157a21); 👬 zdm)
+
+Compare with the previous release: [v8.80.1...v8.80.2](https://github.com/corejslib/core/compare/v8.80.1...v8.80.2)
+
 ### v8.80.1 (2026-11-30)
 
 **Code refactoring**:
