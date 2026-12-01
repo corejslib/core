@@ -1,5 +1,15 @@
 # Changelog
 
+### v8.80.3 (2026-12-01)
+
+**Other changes**:
+
+- chore: lint (● [681ab82](https://github.com/corejslib/core/commit/681ab82f6); 👬 zdm)
+
+- chore(metadata): remove nenv executable entry (● [7126d72](https://github.com/corejslib/core/commit/7126d72d2); 👬 zdm)
+
+Compare with the previous release: [v8.80.2...v8.80.3](https://github.com/corejslib/core/compare/v8.80.2...v8.80.3)
+
 ### v8.80.2 (2026-11-30)
 
 **Code refactoring**:
