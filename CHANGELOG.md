@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.81.2 (2026-12-02)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix glob api (● [595a256](https://github.com/corejslib/core/commit/595a256ad), [42ae5ca](https://github.com/corejslib/core/commit/42ae5cac7), [a856eff](https://github.com/corejslib/core/commit/a856effe5), [6c320f8](https://github.com/corejslib/core/commit/6c320f87c), [25df096](https://github.com/corejslib/core/commit/25df0960a), [c53a3eb](https://github.com/corejslib/core/commit/c53a3ebf3), [0e9e9b4](https://github.com/corejslib/core/commit/0e9e9b43a); 👬 zdm)
+
+- \[PATCH] fix: fix tar compression detector (● [823ab69](https://github.com/corejslib/core/commit/823ab69d9), [4c4c249](https://github.com/corejslib/core/commit/4c4c24926), [56af01b](https://github.com/corejslib/core/commit/56af01b81); 👬 zdm)
+
+- \[PATCH] fix: remove HTML nodes from rendered markdown (● [1034240](https://github.com/corejslib/core/commit/1034240d9); 👬 zdm)
+
+Compare with the previous release: [v8.81.1...v8.81.2](https://github.com/corejslib/core/compare/v8.81.1...v8.81.2)
+
 ### v8.81.1 (2026-12-02)
 
 **Bug fixes**:
