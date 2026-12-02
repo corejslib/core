@@ -1,5 +1,33 @@
 # Changelog
 
+### v8.81.0 (2026-12-02)
+
+**New features**:
+
+- \[MINOR] feat: add patterns initializer and factory constructor (● [25bcd94](https://github.com/corejslib/core/commit/25bcd94b3); 👬 zdm)
+
+- \[MINOR] feat: support custom glob options for tar creation (● [df5eae8](https://github.com/corejslib/core/commit/df5eae866); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update nvim eslint snippets (● [599da7a](https://github.com/corejslib/core/commit/599da7a8e); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: inline tar entry resolution in createTar (● [d03be06](https://github.com/corejslib/core/commit/d03be0610); 👬 zdm)
+
+- \[PATCH] refactor: remove synchronous tar APIs (● [2c22921](https://github.com/corejslib/core/commit/2c2292119); 👬 zdm)
+
+- \[PATCH] refactor: reorder tar input helpers (● [e2aaecf](https://github.com/corejslib/core/commit/e2aaecf04); 👬 zdm)
+
+- \[PATCH] refactor: simplify tar extraction options (● [037c6b9](https://github.com/corejslib/core/commit/037c6b938); 👬 zdm)
+
+- \[PATCH] refactor: simplify tar option handling (● [a999b0f](https://github.com/corejslib/core/commit/a999b0f4d); 👬 zdm)
+
+- \[PATCH] refactor: use web streams for tar input handling (● [289ee0b](https://github.com/corejslib/core/commit/289ee0bed); 👬 zdm)
+
+Compare with the previous release: [v8.80.3...v8.81.0](https://github.com/corejslib/core/compare/v8.80.3...v8.81.0)
+
 ### v8.80.3 (2026-12-01)
 
 **Other changes**:
