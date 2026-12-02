@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.81.1 (2026-12-02)
+
+**Bug fixes**:
+
+- \[PATCH] fix: set executable archive entry modes directly (● [7313d23](https://github.com/corejslib/core/commit/7313d23a8); 👬 zdm)
+
+Compare with the previous release: [v8.81.0...v8.81.1](https://github.com/corejslib/core/compare/v8.81.0...v8.81.1)
+
 ### v8.81.0 (2026-12-02)
 
 **New features**:
