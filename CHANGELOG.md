@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.82.2 (2026-12-03)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prevent glob patterns from blocking traversal roots (● [63efb9b](https://github.com/corejslib/core/commit/63efb9ba8); 👬 zdm)
+
+Compare with the previous release: [v8.82.1...v8.82.2](https://github.com/corejslib/core/compare/v8.82.1...v8.82.2)
+
 ### v8.82.1 (2026-12-03)
 
 **Bug fixes**:
