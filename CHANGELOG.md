@@ -1,5 +1,25 @@
 # Changelog
 
+### v8.82.0 (2026-12-03)
+
+**New features**:
+
+- \[MINOR] feat: add async TmpDir.new() (● [c190195](https://github.com/corejslib/core/commit/c190195e5); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix benchmark table margin (● [3c3bc8c](https://github.com/corejslib/core/commit/3c3bc8cad); 👬 zdm)
+
+- \[PATCH] fix: fix markdown table renderer (● [bfceac7](https://github.com/corejslib/core/commit/bfceac74d); 👬 zdm)
+
+- \[PATCH] fix: fix table column margin colculation (● [a079d18](https://github.com/corejslib/core/commit/a079d18d0); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove base64 web stream implementation (● [80dddc0](https://github.com/corejslib/core/commit/80dddc053); 👬 zdm)
+
+Compare with the previous release: [v8.81.2...v8.82.0](https://github.com/corejslib/core/compare/v8.81.2...v8.82.0)
+
 ### v8.81.2 (2026-12-02)
 
 **Bug fixes**:
