@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.82.1 (2026-12-03)
+
+**Bug fixes**:
+
+- \[PATCH] fix: avoid denied lookup when search patterns are unavailable (● [f91320b](https://github.com/corejslib/core/commit/f91320b02); 👬 zdm)
+
+Compare with the previous release: [v8.82.0...v8.82.1](https://github.com/corejslib/core/compare/v8.82.0...v8.82.1)
+
 ### v8.82.0 (2026-12-03)
 
 **New features**:
