@@ -1,5 +1,27 @@
 # Changelog
 
+### v8.83.0 (2026-12-04)
+
+**New features**:
+
+- \[MINOR] feat: add browser markdown and yaml template helpers (● [491125f](https://github.com/corejslib/core/commit/491125f3c); 👬 zdm)
+
+- \[MINOR] feat: add shared template tag helpers (● [f1067dd](https://github.com/corejslib/core/commit/f1067dd2b); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: allow valid Windows drive letter prefixes in paths (● [a9b6a3d](https://github.com/corejslib/core/commit/a9b6a3d28); 👬 zdm)
+
+- \[PATCH] fix: correct glob traversal and ignore handling (● [ec77a86](https://github.com/corejslib/core/commit/ec77a8668); 👬 zdm)
+
+- \[PATCH] fix: handle invalid paths and close file handles reliably (● [e651642](https://github.com/corejslib/core/commit/e65164281); 👬 zdm)
+
+- \[PATCH] fix: preserve removal errors in rmDirEntries (● [487f404](https://github.com/corejslib/core/commit/487f4044d); 👬 zdm)
+
+- \[PATCH] fix: prevent infinite glob traversal through symlink loops (● [a6945e0](https://github.com/corejslib/core/commit/a6945e060); 👬 zdm)
+
+Compare with the previous release: [v8.82.2...v8.83.0](https://github.com/corejslib/core/compare/v8.82.2...v8.83.0)
+
 ### v8.82.2 (2026-12-03)
 
 **Bug fixes**:
