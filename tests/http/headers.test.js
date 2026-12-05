@@ -39,14 +39,11 @@ const TESTS = [
                 cookies[ cookie.name ] = cookie.value;
             }
 
-            deepStrictEqual(
-                {
-                    "a": `"1"`,
-                    "b": "ccc",
-                    "c": `"1=2 3"`,
-                },
-                cookies
-            );
+            deepStrictEqual( cookies, {
+                "a": `"1"`,
+                "b": "ccc",
+                "c": `"1=2 3"`,
+            } );
         },
     },
 
@@ -58,22 +55,32 @@ const TESTS = [
         "result": headers => {
             const cookies = headers.setCookie.cookies.map( cookie => cookie.toJSON() );
 
+            // deepStrictEqual does not compare internal state of Temporal objects, so compare "expires" separately
+            deepStrictEqual( cookies.length, 1 );
+            deepStrictEqual( cookies[ 0 ].expires.epochMilliseconds, 1000 );
+
             deepStrictEqual(
+                cookies.map( cookie => {
+                    return {
+                        ...cookie,
+                        "expires": undefined,
+                    };
+                } ),
                 [
                     {
                         "name": "name",
                         "value": "value",
                         "maxAge": undefined,
-                        "expires": Temporal.Instant.fromEpochMilliseconds( 1000 ),
+                        "expires": undefined,
                         "path": "/",
                         "domain": "xn--80aa8ab.google.com",
                         "secure": true,
                         "httpOnly": true,
                         "sameSite": "none",
                         "partitioned": false,
+                        "priority": undefined,
                     },
-                ],
-                cookies
+                ]
             );
         },
     },
