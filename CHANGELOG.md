@@ -1,5 +1,93 @@
 # Changelog
 
+### v8.84.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: add rejected encodings support (● [1965dbd](https://github.com/corejslib/core/commit/1965dbdf2); 👬 zdm)
+
+- \[MINOR] feat: add stale field support to www-authenticate headers (● [45a21ed](https://github.com/corejslib/core/commit/45a21ed02); 👬 zdm)
+
+- \[MINOR] feat: add token68 support to www-authenticate headers (● [2551dbb](https://github.com/corejslib/core/commit/2551dbbcc); 👬 zdm)
+
+- \[MINOR] feat: initialize worker instances through init method (● [436ad80](https://github.com/corejslib/core/commit/436ad8090); 👬 zdm)
+
+- \[MINOR] feat: make sqlite transactions async (● [b4e4849](https://github.com/corejslib/core/commit/b4e4849b9); 👬 zdm)
+
+- \[MINOR] feat: rename env.root to env.rootDir (● [49fb487](https://github.com/corejslib/core/commit/49fb48745); 👬 zdm)
+
+- \[MINOR] feat: track explicitly rejected transfer encodings (● [5bd4c09](https://github.com/corejslib/core/commit/5bd4c0910); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: avoid assigning invalid rfc5987 filenames (● [952e5c4](https://github.com/corejslib/core/commit/952e5c42c); 👬 zdm)
+
+- \[PATCH] fix: correct cache-control directive decoding (● [934ef92](https://github.com/corejslib/core/commit/934ef921e); 👬 zdm)
+
+- \[PATCH] fix: correct header value handling and name lookups (● [0271927](https://github.com/corejslib/core/commit/02719279b); 👬 zdm)
+
+- \[PATCH] fix: correctly parse if-range HTTP dates (● [9543c98](https://github.com/corejslib/core/commit/9543c98f9); 👬 zdm)
+
+- \[PATCH] fix: correctly parse range header values (● [ab8bbe8](https://github.com/corejslib/core/commit/ab8bbe8ca); 👬 zdm)
+
+- \[PATCH] fix: handle cookie serialization edge cases (● [c7f2daf](https://github.com/corejslib/core/commit/c7f2daf86); 👬 zdm)
+
+- \[PATCH] fix: handle invalid header characters and folded lines (● [c5d0b55](https://github.com/corejslib/core/commit/c5d0b55a6); 👬 zdm)
+
+- \[PATCH] fix: handle RFC-compliant HTTP line breaks and header whitespace (● [27f2721](https://github.com/corejslib/core/commit/27f272128); 👬 zdm)
+
+- \[PATCH] fix: harden cookie header parsing (● [7af5b17](https://github.com/corejslib/core/commit/7af5b174f); 👬 zdm)
+
+    Use a null-prototype cookie map and safely decode cookie names and values.
+
+- \[PATCH] fix: harden structured header parsing (● [7305142](https://github.com/corejslib/core/commit/730514282); 👬 zdm)
+
+- \[PATCH] fix: improve header parsing and value validation (● [61c4049](https://github.com/corejslib/core/commit/61c40490c); 👬 zdm)
+
+- \[PATCH] fix: improve HTTP cookie parsing and path matching (● [20de004](https://github.com/corejslib/core/commit/20de00416); 👬 zdm)
+
+- \[PATCH] fix: normalize content type fields and encode boundaries (● [d5141f7](https://github.com/corejslib/core/commit/d5141f7a7); 👬 zdm)
+
+- \[PATCH] fix: parse accept-ranges header values correctly (● [2c329a8](https://github.com/corejslib/core/commit/2c329a8a5); 👬 zdm)
+
+- \[PATCH] fix: pass options to custom inspect calls (● [1cc8d65](https://github.com/corejslib/core/commit/1cc8d6542); 👬 zdm)
+
+- \[PATCH] fix: preserve malformed cookie URI components (● [5baeab1](https://github.com/corejslib/core/commit/5baeab1e1); 👬 zdm)
+
+- \[PATCH] fix: preserve malformed location header uri values (● [179e102](https://github.com/corejslib/core/commit/179e10249); 👬 zdm)
+
+- \[PATCH] fix: preserve string parameters and support bare authentication schemes (● [ef93584](https://github.com/corejslib/core/commit/ef9358491); 👬 zdm)
+
+- \[PATCH] fix: reject invalid content-length header values (● [804a9df](https://github.com/corejslib/core/commit/804a9df38); 👬 zdm)
+
+- \[PATCH] fix: support isWeak when building ETag headers (● [0bc8878](https://github.com/corejslib/core/commit/0bc8878d5); 👬 zdm)
+
+- \[PATCH] fix: support unsatisfied content-range headers (● [379b5af](https://github.com/corejslib/core/commit/379b5af45); 👬 zdm)
+
+- \[PATCH] fix: update cookie redirect tests for encoded paths (● [c7f2fb1](https://github.com/corejslib/core/commit/c7f2fb1c2); 👬 zdm)
+
+- \[PATCH] fix: use weak etag field consistently (● [5c78176](https://github.com/corejslib/core/commit/5c7817635); 👬 zdm)
+
+- \[PATCH] fix: validate header lines and safely store headers (● [8a02aa7](https://github.com/corejslib/core/commit/8a02aa76f); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename git root directory API to cwd (● [b167f6c](https://github.com/corejslib/core/commit/b167f6c51); 👬 zdm)
+
+- \[PATCH] refactor: rename git root property to rootDir (● [bb954df](https://github.com/corejslib/core/commit/bb954df42); 👬 zdm)
+
+- \[PATCH] refactor: rename shared mutex cluster identifiers to namespaces (● [f0ff53b](https://github.com/corejslib/core/commit/f0ff53b53); 👬 zdm)
+
+- \[PATCH] refactor: reuse a shared header parser instance (● [aa8a93b](https://github.com/corejslib/core/commit/aa8a93b32); 👬 zdm)
+
+- \[PATCH] refactor: simplify header mutation logic (● [e3d6e59](https://github.com/corejslib/core/commit/e3d6e5991); 👬 zdm)
+
+**Other changes**:
+
+- chore: update cookie header tests (● [fd2ff58](https://github.com/corejslib/core/commit/fd2ff588b); 👬 zdm)
+
+Compare with the previous release: [v8.83.0...v8.84.0](https://github.com/corejslib/core/compare/v8.83.0...v8.84.0)
+
 ### v8.83.0 (2026-12-04)
 
 **New features**:
