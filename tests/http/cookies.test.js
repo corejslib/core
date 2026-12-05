@@ -76,7 +76,10 @@ async function getHeaders ( cookie, useBrowser, callback ) {
                 "status": 307,
                 "headers": {
                     "location": {
-                        "uri": req.path + "?done",
+
+                        // "location" encodes strings with encodeURI(), so "%" becomes "%25",
+                        // an URL instance is used as is and keeps "%3B" in the path
+                        "uri": new URL( req.url.pathname + "?done", req.url ),
                     },
                     "set-cookie": cookie,
                 },
@@ -88,7 +91,9 @@ async function getHeaders ( cookie, useBrowser, callback ) {
 
     const url = new URL( `http://localhost:${ res.data.port }/` );
 
-    if ( cookie.path ) url.pathname = cookie.path;
+    // ";" can't be used in the "Path" attribute of the "Set-Cookie" header,
+    // so it is sent as "%3B", the request url must contain the same "%3B" to match the cookie path
+    if ( cookie.path ) url.pathname = cookie.path.replaceAll( ";", "%3B" );
 
     if ( useBrowser ) {
         browser = new Browser( url, {
