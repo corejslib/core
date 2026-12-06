@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.86.0 (2026-12-06)
+
+**New features**:
+
+- \[MINOR] feat: improve markdown terminal formatting (● [583325e](https://github.com/corejslib/core/commit/583325eb0); 👬 zdm)
+
+Compare with the previous release: [v8.85.1...v8.86.0](https://github.com/corejslib/core/compare/v8.85.1...v8.86.0)
+
 ### v8.85.1 (2026-12-06)
 
 **Bug fixes**:
