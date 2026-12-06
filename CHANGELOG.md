@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.85.1 (2026-12-06)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prevent concurrent external resource updates (● [7366120](https://github.com/corejslib/core/commit/736612017); 👬 zdm)
+
+Compare with the previous release: [v8.85.0...v8.85.1](https://github.com/corejslib/core/compare/v8.85.0...v8.85.1)
+
 ### v8.85.0 (2026-12-06)
 
 **New features**:
