@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.85.0 (2026-12-06)
+
+**New features**:
+
+- \[MINOR] feat: add styles for markdown icons and blockquotes (● [a444d85](https://github.com/corejslib/core/commit/a444d85cc); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: preserve template interpolations and alert labels (● [9f3e129](https://github.com/corejslib/core/commit/9f3e129b0); 👬 zdm)
+
+- \[PATCH] fix: update markdown alert icons and spacing (● [b5d003c](https://github.com/corejslib/core/commit/b5d003c26); 👬 zdm)
+
+Compare with the previous release: [v8.84.0...v8.85.0](https://github.com/corejslib/core/compare/v8.84.0...v8.85.0)
+
 ### v8.84.0 (2026-12-05)
 
 **New features**:
