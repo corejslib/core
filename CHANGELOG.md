@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.86.2 (2026-12-07)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove redundant blank lines (● [49f82c8](https://github.com/corejslib/core/commit/49f82c89c); 👬 zdm)
+
+Compare with the previous release: [v8.86.1...v8.86.2](https://github.com/corejslib/core/compare/v8.86.1...v8.86.2)
+
 ### v8.86.1 (2026-12-07)
 
 **Bug fixes**:
