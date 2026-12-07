@@ -1,5 +1,15 @@
 # Changelog
 
+### v8.86.1 (2026-12-07)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prevent empty lines when removing html nodes (● [e41b8c8](https://github.com/corejslib/core/commit/e41b8c857); 👬 zdm)
+
+- \[PATCH] fix: trim rendered markdown output (● [a04dcdc](https://github.com/corejslib/core/commit/a04dcdc68); 👬 zdm)
+
+Compare with the previous release: [v8.86.0...v8.86.1](https://github.com/corejslib/core/compare/v8.86.0...v8.86.1)
+
 ### v8.86.0 (2026-12-06)
 
 **New features**:
