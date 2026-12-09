@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.87.0 (2026-12-09)
+
+**New features**:
+
+- \[MINOR] feat: add destroy controller .abortSignal (● [2399d45](https://github.com/corejslib/core/commit/2399d4588); 👬 zdm)
+
+Compare with the previous release: [v8.86.2...v8.87.0](https://github.com/corejslib/core/compare/v8.86.2...v8.87.0)
+
 ### v8.86.2 (2026-12-07)
 
 **Code refactoring**:
