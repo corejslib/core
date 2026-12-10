@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.89.0 (2026-12-10)
+
+**New features**:
+
+- \[MINOR] feat: add distinct markdown heading styles (● [ec93071](https://github.com/corejslib/core/commit/ec9307184); 👬 zdm)
+
+Compare with the previous release: [v8.88.0...v8.89.0](https://github.com/corejslib/core/compare/v8.88.0...v8.89.0)
+
 ### v8.88.0 (2026-12-10)
 
 **New features**:
