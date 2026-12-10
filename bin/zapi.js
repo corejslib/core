@@ -242,7 +242,7 @@ class ApiCli {
                     JSON.stringify(
                         {
                             event,
-                            "arguments": args,
+                            "data": args,
                         },
                         null,
                         4
