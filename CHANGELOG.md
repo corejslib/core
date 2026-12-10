@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.88.0 (2026-12-10)
+
+**New features**:
+
+- \[MINOR] feat: add lifecycle manager custom inspection (● [00f3725](https://github.com/corejslib/core/commit/00f37257c); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove http server .nginxAddress (● [c204b5c](https://github.com/corejslib/core/commit/c204b5c7f); 👬 zdm)
+
+Compare with the previous release: [v8.87.2...v8.88.0](https://github.com/corejslib/core/compare/v8.87.2...v8.88.0)
+
 ### v8.87.2 (2026-12-10)
 
 **Bug fixes**:
