@@ -1,5 +1,21 @@
 # Changelog
 
+### v8.87.1 (2026-12-10)
+
+**Bug fixes**:
+
+- \[PATCH] fix: distinguish worker and process exit logs (● [dd2d3ba](https://github.com/corejslib/core/commit/dd2d3ba72); 👬 zdm)
+
+- \[PATCH] fix: use data field for event arguments (● [33c81dd](https://github.com/corejslib/core/commit/33c81dddf); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove max listeners overrides (● [8433e2f](https://github.com/corejslib/core/commit/8433e2fd6); 👬 zdm)
+
+- \[PATCH] refactor: remove max listeners support (● [eef6e8d](https://github.com/corejslib/core/commit/eef6e8da6); 👬 zdm)
+
+Compare with the previous release: [v8.87.0...v8.87.1](https://github.com/corejslib/core/compare/v8.87.0...v8.87.1)
+
 ### v8.87.0 (2026-12-09)
 
 **New features**:
