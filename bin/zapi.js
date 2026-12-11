@@ -86,6 +86,10 @@ const CLI = {
         },
     },
     "commands": {
+        "version": {
+            "short": "v",
+            "title": "Get API server version",
+        },
         "schema": {
             "short": "s",
             "title": "Get the API schema",
@@ -167,6 +171,21 @@ class ApiCli {
     }
 
     // public
+    async version () {
+        const res = await this.#getApi().call( "/version" );
+
+        if ( !res.ok ) return this.#logError( res );
+
+        if ( this.#json ) {
+            console.log( JSON.stringify( res.data, null, 4 ) );
+        }
+        else {
+            console.log( res.data );
+        }
+
+        return res;
+    }
+
     async schema ( methodPatterns ) {
         const res = await this.#getApi().call( "/schema" );
         if ( !res.ok ) return this.#logError( res );
@@ -298,7 +317,7 @@ class ApiCli {
     }
 
     #logError ( res ) {
-        if ( res.ok ) return;
+        if ( res.ok ) return res;
 
         if ( this.#json ) {
             console.log( JSON.stringify( res, null, 4 ) );
@@ -375,7 +394,10 @@ const apiCli = new ApiCli( {
     "json": process.cli.globalOptions.json,
 } );
 
-if ( process.cli.command === "schema" ) {
+if ( process.cli.command === "version" ) {
+    res = await apiCli.version();
+}
+else if ( process.cli.command === "schema" ) {
     res = await apiCli.schema( process.cli.arguments[ "method-pattern" ] );
 }
 else if ( process.cli.command === "call" ) {
@@ -454,7 +476,7 @@ docker exec -it <CONTAINER-ID> bash
 ## API call example
 
 \`\`\`sh
-MSYS2_ARG_CONV_EXCL="*" zapi --url "http://devel/" call "/v1/test" "$(
+MSYS2_ARG_CONV_EXCL="*" zapi --url "http://localhost/" call "/v1/test" "$(
     cat << 'EOF'
 [
     "argument-1",
