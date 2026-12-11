@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.90.0 (2026-12-11)
+
+**New features**:
+
+- \[MINOR] feat: add service discovery CLI options (● [d0b84d5](https://github.com/corejslib/core/commit/d0b84d5fe); 👬 zdm)
+
+- \[MINOR] feat: add zapi version command (● [3ffb2f9](https://github.com/corejslib/core/commit/3ffb2f9fd); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix default zapi ports (● [dd7419a](https://github.com/corejslib/core/commit/dd7419a4e); 👬 zdm)
+
+Compare with the previous release: [v8.89.0...v8.90.0](https://github.com/corejslib/core/compare/v8.89.0...v8.90.0)
+
 ### v8.89.0 (2026-12-10)
 
 **New features**:
