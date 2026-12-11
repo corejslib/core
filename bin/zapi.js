@@ -12,8 +12,8 @@ import Message from "#lib/message";
 import Table from "#lib/text/table";
 import * as yaml from "#lib/yaml";
 
-const DEFAULT_URL = "http://127.0.0.1:81/",
-    DEFAULT_CLUSTER_URL = "ws://cluster:81/";
+const DEFAULT_URL = "http://127.0.0.1/",
+    DEFAULT_CLUSTER_URL = "ws://cluster/";
 
 const CLI = {
     "title": "Core API client",
@@ -454,7 +454,7 @@ docker exec -it <CONTAINER-ID> bash
 ## API call example
 
 \`\`\`sh
-MSYS2_ARG_CONV_EXCL="*" zapi --url "http://devel:81/" call "/v1/test" "$(
+MSYS2_ARG_CONV_EXCL="*" zapi --url "http://devel/" call "/v1/test" "$(
     cat << 'EOF'
 [
     "argument-1",
