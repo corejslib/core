@@ -27,6 +27,23 @@ const CLI = {
                 "format": "url",
             },
         },
+        "app": {
+            "short": "a",
+            "description": "Service discovery application name",
+            "schema": {
+                "type": "string",
+                "format": "kebab-case",
+            },
+        },
+        "service": {
+            "short": "s",
+            "description": "Service discovery service name",
+            "default": "rpc",
+            "schema": {
+                "type": "string",
+                "format": "kebab-case",
+            },
+        },
         "cluster-url": {
             "short": "c",
             "description": "Cluster service discovery API URL",
@@ -273,6 +290,7 @@ class ApiCli {
                 "token": this.#token,
                 "locale": this.#locale,
                 serviceDiscovery,
+                "maxConnections": 1,
             } );
         }
 
@@ -339,16 +357,23 @@ class ApiCli {
 
 await Cli.parse( CLI );
 
+let res, url;
+
+if ( process.cli.globalOptions.app && process.cli.globalOptions.service ) {
+    url = `ws://${ ServiceDiscovery.hostname }/${ process.cli.globalOptions.app }/${ process.cli.globalOptions.service }`;
+}
+else {
+    url = process.cli.globalOptions.url;
+}
+
 const apiCli = new ApiCli( {
-    "url": process.cli.globalOptions.url,
+    url,
     "clusterUrl": process.cli.globalOptions[ "cluster-url" ],
     "version": process.cli.globalOptions[ "default-version" ],
     "token": process.cli.globalOptions.token,
     "locale": process.cli.globalOptions.locale,
     "json": process.cli.globalOptions.json,
 } );
-
-let res;
 
 if ( process.cli.command === "schema" ) {
     res = await apiCli.schema( process.cli.arguments[ "method-pattern" ] );
