@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.91.1 (2026-12-13)
+
+**Bug fixes**:
+
+- \[PATCH] fix: await unix socket chmod and standardize listen results (● [b918666](https://github.com/corejslib/core/commit/b91866667); 👬 zdm)
+
+Compare with the previous release: [v8.91.0...v8.91.1](https://github.com/corejslib/core/compare/v8.91.0...v8.91.1)
+
 ### v8.91.0 (2026-12-13)
 
 **New features**:
