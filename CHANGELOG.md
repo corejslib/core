@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.91.2 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: streamline http server listen results (● [a550116](https://github.com/corejslib/core/commit/a550116a1); 👬 zdm)
+
+Compare with the previous release: [v8.91.1...v8.91.2](https://github.com/corejslib/core/compare/v8.91.1...v8.91.2)
+
 ### v8.91.1 (2026-12-13)
 
 **Bug fixes**:
