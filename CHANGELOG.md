@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.91.0 (2026-12-13)
+
+**New features**:
+
+- \[MINOR] feat: add env async / sync load methods, add env name option (● [06da340](https://github.com/corejslib/core/commit/06da34074); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix load env configs order (● [939fbb9](https://github.com/corejslib/core/commit/939fbb921); 👬 zdm)
+
+Compare with the previous release: [v8.90.0...v8.91.0](https://github.com/corejslib/core/compare/v8.90.0...v8.91.0)
+
 ### v8.90.0 (2026-12-11)
 
 **New features**:
