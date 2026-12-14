@@ -3,7 +3,7 @@
 import { strictEqual } from "node:assert";
 import { suite, test } from "node:test";
 import Browser from "#lib/browser";
-import Server from "#lib/http/server";
+import HttpServer from "#lib/http/server";
 
 const TESTS = [
     { "etag": "a", "result": "a" },
@@ -42,7 +42,7 @@ async function getHeaders ( etag, callback ) {
 </script>
 `;
 
-    const server = new Server().any( "/*", async req => {
+    const server = new HttpServer().any( "/*", async req => {
         if ( req.headers.has( "referer" ) ) {
             await req.end();
 
@@ -68,7 +68,10 @@ async function getHeaders ( etag, callback ) {
         }
     } );
 
-    res = await server.start( { "address": "localhost", "port": 0 } );
+    res = await server.start( {
+        "hostname": "localhost",
+        "port": 0,
+    } );
 
     const url = new URL( `http://localhost:${ res.data.port }/` );
 

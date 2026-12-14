@@ -5,7 +5,7 @@ import { suite, test } from "node:test";
 import Browser from "#lib/browser";
 import fetch from "#lib/fetch";
 import Cookie from "#lib/http/cookie";
-import Server from "#lib/http/server";
+import HttpServer from "#lib/http/server";
 
 const TESTS = [
     {
@@ -61,7 +61,7 @@ async function testCookies ( cookie, useBrowser ) {
 async function getHeaders ( cookie, useBrowser, callback ) {
     var res, browser;
 
-    const server = new Server().get( "/*", async req => {
+    const server = new HttpServer().get( "/*", async req => {
         if ( req.url.searchParams?.has( "done" ) ) {
             await req.end();
 
@@ -87,7 +87,10 @@ async function getHeaders ( cookie, useBrowser, callback ) {
         }
     } );
 
-    res = await server.start( { "address": "localhost", "port": 0 } );
+    res = await server.start( {
+        "hostname": "localhost",
+        "port": 0,
+    } );
 
     const url = new URL( `http://localhost:${ res.data.port }/` );
 

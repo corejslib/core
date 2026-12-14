@@ -8,7 +8,7 @@ import Browser from "#lib/browser";
 import fetch from "#lib/fetch";
 import FormData from "#lib/form-data";
 import Headers from "#lib/http/headers";
-import Server from "#lib/http/server";
+import HttpServer from "#lib/http/server";
 
 const TESTS = [
     {
@@ -85,7 +85,7 @@ async function getHeaders ( header, client, postFormData, callback ) {
 </script>
 `;
 
-    const server = new Server().any( "/*", async req => {
+    const server = new HttpServer().any( "/*", async req => {
         if ( req.method === "POST" ) {
             let headers;
 
@@ -116,7 +116,10 @@ async function getHeaders ( header, client, postFormData, callback ) {
         }
     } );
 
-    res = await server.start( { "address": "localhost", "port": 0 } );
+    res = await server.start( {
+        "hostname": "localhost",
+        "port": 0,
+    } );
 
     const url = new URL( `http://localhost:${ res.data.port }/` );
 
