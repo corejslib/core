@@ -69,7 +69,7 @@ async function getHeaders ( etag, callback ) {
     } );
 
     res = await server.start( {
-        "hostname": "localhost",
+        "address": "localhost",
         "port": 0,
     } );
 

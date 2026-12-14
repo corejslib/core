@@ -88,7 +88,7 @@ async function getHeaders ( cookie, useBrowser, callback ) {
     } );
 
     res = await server.start( {
-        "hostname": "localhost",
+        "address": "localhost",
         "port": 0,
     } );
 

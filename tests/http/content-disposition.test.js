@@ -117,7 +117,7 @@ async function getHeaders ( header, client, postFormData, callback ) {
     } );
 
     res = await server.start( {
-        "hostname": "localhost",
+        "address": "localhost",
         "port": 0,
     } );
 
