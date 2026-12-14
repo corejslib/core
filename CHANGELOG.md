@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.93.0 (2026-12-14)
+
+**New features**:
+
+- \[MINOR] feat: add lifecycle management to proxy server (● [5467edc](https://github.com/corejslib/core/commit/5467edc38); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename server hostname option and getter to address (● [b54ec47](https://github.com/corejslib/core/commit/b54ec4791); 👬 zdm)
+
+- \[PATCH] refactor: replace proxy hostname with address (● [972e433](https://github.com/corejslib/core/commit/972e433f1); 👬 zdm)
+
+Compare with the previous release: [v8.92.0...v8.93.0](https://github.com/corejslib/core/compare/v8.92.0...v8.93.0)
+
 ### v8.92.0 (2026-12-14)
 
 **New features**:
