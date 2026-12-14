@@ -1,5 +1,21 @@
 # Changelog
 
+### v8.92.0 (2026-12-14)
+
+**New features**:
+
+- \[MINOR] feat: expose hostname and listen result metadata (● [65fc100](https://github.com/corejslib/core/commit/65fc10050); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename host parameter to hostname (● [b054026](https://github.com/corejslib/core/commit/b05402666); 👬 zdm)
+
+- \[PATCH] refactor: rename server address option to hostname (● [e4a4840](https://github.com/corejslib/core/commit/e4a484038); 👬 zdm)
+
+- \[PATCH] refactor: update HTTP server test setup (● [0285fb2](https://github.com/corejslib/core/commit/0285fb267); 👬 zdm)
+
+Compare with the previous release: [v8.91.2...v8.92.0](https://github.com/corejslib/core/compare/v8.91.2...v8.92.0)
+
 ### v8.91.2 (2026-12-13)
 
 **Code refactoring**:
