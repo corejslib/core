@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.94.0 (2026-12-15)
+
+**New features**:
+
+- \[MINOR] feat: add versioned external resource links (● [dbe41cd](https://github.com/corejslib/core/commit/dbe41cdf5); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: handle cross-device resource directory backups (● [35fd4b9](https://github.com/corejslib/core/commit/35fd4b9b9); 👬 zdm)
+
+- \[PATCH] fix: support external resources on file systems without links (● [8dba00b](https://github.com/corejslib/core/commit/8dba00b8e); 👬 zdm)
+
+Compare with the previous release: [v8.93.0...v8.94.0](https://github.com/corejslib/core/compare/v8.93.0...v8.94.0)
+
 ### v8.93.0 (2026-12-14)
 
 **New features**:
