@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.94.1 (2026-12-15)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix external resource storage (● [5d9a296](https://github.com/corejslib/core/commit/5d9a2966c); 👬 zdm)
+
+Compare with the previous release: [v8.94.0...v8.94.1](https://github.com/corejslib/core/compare/v8.94.0...v8.94.1)
+
 ### v8.94.0 (2026-12-15)
 
 **New features**:
