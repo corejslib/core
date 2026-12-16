@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.95.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: add service metadata (● [bd6de3e](https://github.com/corejslib/core/commit/bd6de3e78); 👬 zdm)
+
+Compare with the previous release: [v8.94.1...v8.95.0](https://github.com/corejslib/core/compare/v8.94.1...v8.95.0)
+
 ### v8.94.1 (2026-12-15)
 
 **Bug fixes**:
