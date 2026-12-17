@@ -1,5 +1,17 @@
 # Changelog
 
+### v8.95.1 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: apply ansi header formatting to markdown table titles (● [829c82d](https://github.com/corejslib/core/commit/829c82def); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: centralize cli table header styling (● [257880a](https://github.com/corejslib/core/commit/257880ac4); 👬 zdm)
+
+Compare with the previous release: [v8.95.0...v8.95.1](https://github.com/corejslib/core/compare/v8.95.0...v8.95.1)
+
 ### v8.95.0 (2026-12-16)
 
 **New features**:
