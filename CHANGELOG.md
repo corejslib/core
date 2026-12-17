@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.95.2 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix ansi hl style (● [d25c8f2](https://github.com/corejslib/core/commit/d25c8f2e2); 👬 zdm)
+
+- \[PATCH] fix: fix ansi styles (● [aa6932f](https://github.com/corejslib/core/commit/aa6932f1e); 👬 zdm)
+
+- \[PATCH] fix: fix benchmark report (● [62b91a6](https://github.com/corejslib/core/commit/62b91a67d); 👬 zdm)
+
+- \[PATCH] fix: remove ansi dark label (● [31cf7b4](https://github.com/corejslib/core/commit/31cf7b4fa); 👬 zdm)
+
+Compare with the previous release: [v8.95.1...v8.95.2](https://github.com/corejslib/core/compare/v8.95.1...v8.95.2)
+
 ### v8.95.1 (2026-12-17)
 
 **Bug fixes**:
