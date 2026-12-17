@@ -345,12 +345,12 @@ class ApiCli {
             "header": false,
             "columns": {
                 "id": {
-                    "title": ansi.hl( "ID" ),
+                    "title": ansi.header( "ID" ),
                     "headerAlign": "start",
                     "headerValign": "end",
                 },
                 "title": {
-                    "title": ansi.hl( "TITLE" ),
+                    "title": ansi.header( "TITLE" ),
                     "headerAlign": "start",
                     "headerValign": "end",
                 },
