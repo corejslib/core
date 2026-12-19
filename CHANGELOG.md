@@ -1,5 +1,29 @@
 # Changelog
 
+### v8.97.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: add configurable connection timeout for port checks (● [f3cdc72](https://github.com/corejslib/core/commit/f3cdc7211); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: harden smtp command and header handling (● [b7ce8a6](https://github.com/corejslib/core/commit/b7ce8a6c8); 👬 zdm)
+
+- \[PATCH] fix: improve socket connection handling and error recovery (● [e9fe1f2](https://github.com/corejslib/core/commit/e9fe1f2ab); 👬 zdm)
+
+- \[PATCH] fix: prevent upgrading direct TLS smtp sockets twice (● [f76705e](https://github.com/corejslib/core/commit/f76705eea); 👬 zdm)
+
+- \[PATCH] fix: support tls connections over unix sockets (● [2c716b5](https://github.com/corejslib/core/commit/2c716b5ce); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: clarify tls option handling (● [037b64a](https://github.com/corejslib/core/commit/037b64a9f); 👬 zdm)
+
+- \[PATCH] refactor: statically import TLS connection helper (● [a63aa2d](https://github.com/corejslib/core/commit/a63aa2da1); 👬 zdm)
+
+Compare with the previous release: [v8.96.0...v8.97.0](https://github.com/corejslib/core/compare/v8.96.0...v8.97.0)
+
 ### v8.96.0 (2026-12-19)
 
 **New features**:
