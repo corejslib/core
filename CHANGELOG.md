@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.96.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: add changelog string generation for git releases (● [f975cc5](https://github.com/corejslib/core/commit/f975cc530); 👬 zdm)
+
+- \[MINOR] feat: add configurable release status in changelog strings (● [093861c](https://github.com/corejslib/core/commit/093861c0c); 👬 zdm)
+
+- \[MINOR] feat: add released state to git releases (● [f4f151d](https://github.com/corejslib/core/commit/f4f151d16); 👬 zdm)
+
+- \[MINOR] feat: limit changelog commit subjects with maxCommits (● [c2cccd2](https://github.com/corejslib/core/commit/c2cccd286); 👬 zdm)
+
+Compare with the previous release: [v8.95.2...v8.96.0](https://github.com/corejslib/core/compare/v8.95.2...v8.96.0)
+
 ### v8.95.2 (2026-12-17)
 
 **Bug fixes**:
