@@ -1,5 +1,21 @@
 # Changelog
 
+### v8.98.0 (2026-12-20)
+
+**New features**:
+
+- \[MINOR] feat: add accept header support (● [d317772](https://github.com/corejslib/core/commit/d31777278); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: align accept header fields with content types (● [3440989](https://github.com/corejslib/core/commit/3440989e4); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: remove webpack server helper (● [3a4759c](https://github.com/corejslib/core/commit/3a4759c31); 👬 zdm)
+
+Compare with the previous release: [v8.97.0...v8.98.0](https://github.com/corejslib/core/compare/v8.97.0...v8.98.0)
+
 ### v8.97.0 (2026-12-19)
 
 **New features**:
