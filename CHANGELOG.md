@@ -1,5 +1,27 @@
 # Changelog
 
+### v8.99.0 (2026-12-21)
+
+**New features**:
+
+- \[MINOR] feat: enhance semantic version increment behavior (● [b516b94](https://github.com/corejslib/core/commit/b516b94d2); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: align semantic version test expectations (● [5b67695](https://github.com/corejslib/core/commit/5b67695b2); 👬 zdm)
+
+- \[PATCH] fix: enforce semantic version parsing and comparison rules (● [1446b87](https://github.com/corejslib/core/commit/1446b8744); 👬 zdm)
+
+- \[PATCH] fix: improve git command handling and parsing (● [f1c6ef5](https://github.com/corejslib/core/commit/f1c6ef5b1); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: replace var declarations with let (● [40f03c0](https://github.com/corejslib/core/commit/40f03c030); 👬 zdm)
+
+- \[PATCH] refactor: replace var with let in version increment method (● [bae9029](https://github.com/corejslib/core/commit/bae902968); 👬 zdm)
+
+Compare with the previous release: [v8.98.0...v8.99.0](https://github.com/corejslib/core/compare/v8.98.0...v8.99.0)
+
 ### v8.98.0 (2026-12-20)
 
 **New features**:
