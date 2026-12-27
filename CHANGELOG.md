@@ -1,5 +1,15 @@
 # Changelog
 
+### v8.99.1 (2026-12-27)
+
+**Bug fixes**:
+
+- \[PATCH] fix: normalize ffprobe stream and tag metadata (● [72f5aeb](https://github.com/corejslib/core/commit/72f5aeb82); 👬 zdm)
+
+- \[PATCH] fix: report ffmpeg probe failures with stderr (● [2715f6e](https://github.com/corejslib/core/commit/2715f6e51); 👬 zdm)
+
+Compare with the previous release: [v8.99.0...v8.99.1](https://github.com/corejslib/core/compare/v8.99.0...v8.99.1)
+
 ### v8.99.0 (2026-12-21)
 
 **New features**:
