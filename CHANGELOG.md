@@ -1,5 +1,19 @@
 # Changelog
 
+### v8.101.1 (2026-12-29)
+
+**Bug fixes**:
+
+- \[PATCH] fix: normalize env config before merging (● [298e555](https://github.com/corejslib/core/commit/298e55537); 👬 zdm)
+
+- \[PATCH] fix: resolve environment variables recursively and detect cycles (● [8675540](https://github.com/corejslib/core/commit/867554042); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: simplify environment config loading (● [c5d64f8](https://github.com/corejslib/core/commit/c5d64f8aa); 👬 zdm)
+
+Compare with the previous release: [v8.101.0...v8.101.1](https://github.com/corejslib/core/compare/v8.101.0...v8.101.1)
+
 ### v8.101.0 (2026-12-29)
 
 **New features**:
