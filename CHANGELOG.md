@@ -1,5 +1,23 @@
 # Changelog
 
+### v8.100.0 (2026-12-29)
+
+**New features**:
+
+- \[MINOR] feat: add configurable user environment merging (● [b7192d1](https://github.com/corejslib/core/commit/b7192d161); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prepare environment values consistently (● [620be11](https://github.com/corejslib/core/commit/620be112b); 👬 zdm)
+
+- \[PATCH] fix: preserve env config values while merging environment variables (● [7fc1b36](https://github.com/corejslib/core/commit/7fc1b3652); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: clarify environment variable merging (● [b0d27dd](https://github.com/corejslib/core/commit/b0d27dd93); 👬 zdm)
+
+Compare with the previous release: [v8.99.1...v8.100.0](https://github.com/corejslib/core/compare/v8.99.1...v8.100.0)
+
 ### v8.99.1 (2026-12-27)
 
 **Bug fixes**:
