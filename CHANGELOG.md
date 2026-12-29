@@ -1,5 +1,13 @@
 # Changelog
 
+### v8.101.2 (2026-12-29)
+
+**Other changes**:
+
+- build(deps): upgrade adm-zip to 0.7.0 (● [01dc777](https://github.com/corejslib/core/commit/01dc777ca); 👬 zdm)
+
+Compare with the previous release: [v8.101.1...v8.101.2](https://github.com/corejslib/core/compare/v8.101.1...v8.101.2)
+
 ### v8.101.1 (2026-12-29)
 
 **Bug fixes**:
