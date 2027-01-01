@@ -1,5 +1,21 @@
 # Changelog
 
+### v8.102.0 (2027-01-01)
+
+**New features**:
+
+- \[MINOR] feat: add atomic file writing (● [436e3d3](https://github.com/corejslib/core/commit/436e3d3e6); 👬 zdm)
+
+- \[MINOR] feat: add write options and abort handling to atomic writes (● [41937a1](https://github.com/corejslib/core/commit/41937a154); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: extract external resource atomic writes to fs module (● [89cc645](https://github.com/corejslib/core/commit/89cc645b4); 👬 zdm)
+
+- \[PATCH] refactor: simplify atomic temporary file handling (● [732c380](https://github.com/corejslib/core/commit/732c38084); 👬 zdm)
+
+Compare with the previous release: [v8.101.2...v8.102.0](https://github.com/corejslib/core/compare/v8.101.2...v8.102.0)
+
 ### v8.101.2 (2026-12-29)
 
 **Other changes**:
